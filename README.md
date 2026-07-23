@@ -70,23 +70,6 @@ npm test           # generator invariants
 npm run build      # production build to dist/
 ```
 
-## Deploy to GitHub Pages
-
-`vite.config.ts` uses `base: './'` (relative asset URLs), so the build works from
-any Pages path without further config.
-
-```bash
-git init && git add -A && git commit -m "Weekly Top-3 Ritual"
-# create a GitHub repo, then:
-git remote add origin git@github.com:<you>/<repo>.git
-git push -u origin main
-
-npm run deploy     # builds and pushes dist/ to the gh-pages branch
-```
-
-Then, in the repo's **Settings → Pages**, set the source to the **`gh-pages`**
-branch. Your site publishes at `https://<you>.github.io/<repo>/`.
-
 ## Roadmap
 
 The source chapter covers more than proactive calendar design. Those lessons were
