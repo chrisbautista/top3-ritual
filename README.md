@@ -8,7 +8,7 @@ leaving the rest as deliberate buffer.
 It's both a real personal planning tool and a portfolio piece: no backend, no
 accounts, no calendar API. Your plan lives in your browser.
 
-> **Live demo:** _add your GitHub Pages URL here after deploying (see below)._
+> **Live demo:** https://chrisbautista.github.io/top3-ritual/
 
 ## Screenshots
 
