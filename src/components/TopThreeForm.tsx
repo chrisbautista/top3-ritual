@@ -67,7 +67,7 @@ export default function TopThreeForm({ priorities, onChange, onGenerate }: Props
                   placeholder={PLACEHOLDERS[i]}
                   aria-label={RANK_LABELS[i]}
                   onChange={(e) => setTitle(i, e.target.value)}
-                  className="w-full bg-transparent text-base font-medium text-[var(--text)] outline-none placeholder:text-[var(--text-muted)]"
+                  className="w-full rounded bg-transparent text-base font-medium text-[var(--text)] outline-offset-4 placeholder:text-[var(--text-muted)] focus-visible:outline-2 focus-visible:outline-[var(--accent)]"
                 />
                 <div className="flex shrink-0 flex-col">
                   <button
