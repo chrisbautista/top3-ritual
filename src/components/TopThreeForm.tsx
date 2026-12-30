@@ -73,9 +73,9 @@ export default function TopThreeForm({ priorities, onChange, onGenerate }: Props
                   <button
                     type="button"
                     onClick={() => move(i, -1)}
-                    disabled={i === 0}
+                    aria-disabled={i === 0}
                     aria-label={`Move "${p.title || `priority ${i + 1}`}" up`}
-                    className="flex h-5 w-6 items-center justify-center rounded text-[var(--text-muted)] transition hover:text-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-25"
+                    className="flex h-6 w-6 items-center justify-center rounded text-[var(--text-muted)] transition hover:text-[var(--accent)] aria-disabled:cursor-not-allowed aria-disabled:opacity-25"
                   >
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden>
                       <path d="M6 15l6-6 6 6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
@@ -84,9 +84,9 @@ export default function TopThreeForm({ priorities, onChange, onGenerate }: Props
                   <button
                     type="button"
                     onClick={() => move(i, 1)}
-                    disabled={i === priorities.length - 1}
+                    aria-disabled={i === priorities.length - 1}
                     aria-label={`Move "${p.title || `priority ${i + 1}`}" down`}
-                    className="flex h-5 w-6 items-center justify-center rounded text-[var(--text-muted)] transition hover:text-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-25"
+                    className="flex h-6 w-6 items-center justify-center rounded text-[var(--text-muted)] transition hover:text-[var(--accent)] aria-disabled:cursor-not-allowed aria-disabled:opacity-25"
                   >
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden>
                       <path d="M6 9l6 6 6-6" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
